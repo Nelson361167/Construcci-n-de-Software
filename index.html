@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proceso de Desarrollo de Software</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent1: #e74c3c;
+            --accent2: #2ecc71;
+            --accent3: #f39c12;
+            --accent4: #9b59b6;
+            --light: #ecf0f1;
+            --dark: #34495e;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--secondary);
+        }
+        
+        h1 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+        }
+        
+        h2 {
+            color: var(--secondary);
+            margin: 25px 0 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        h3 {
+            color: var(--dark);
+            margin: 20px 0 10px;
+        }
+        
+        p {
+            margin-bottom: 15px;
+        }
+        
+        .intro {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        
+        .process-container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .phase {
+            border-left: 4px solid;
+            padding-left: 20px;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            background: white;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        .phase-1 { border-color: var(--accent1); }
+        .phase-2 { border-color: var(--accent2); }
+        .phase-3 { border-color: var(--accent3); }
+        .phase-4 { border-color: var(--accent4); }
+        .phase-5 { border-color: var(--secondary); }
+        .phase-6 { border-color: var(--primary); }
+        
+        .phase-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .phase-number {
+            background: var(--dark);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+        }
+        
+        .phase-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        
+        .details {
+            margin-left: 55px;
+        }
+        
+        .key-points {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .key-points ul {
+            padding-left: 20px;
+        }
+        
+        .key-points li {
+            margin-bottom: 8px;
+        }
+        
+        .transversal-activities {
+            background: var(--light);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        
+        .activity-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .activity-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+        
+        .activity-card h4 {
+            color: var(--secondary);
+            margin-bottom: 10px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--light);
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .activity-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .details {
+                margin-left: 0;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Proceso de Desarrollo de Software</h1>
+            <p>Una infografía completa sobre las fases, metodologías y buenas prácticas</p>
+        </header>
+        
+        <section class="intro">
+            <p>El desarrollo de software es un proceso complejo y en constante evolución que abarca un conjunto de actividades informáticas dedicadas a la creación, diseño, implementación y soporte de software. Su objetivo principal es generar soluciones informáticas personalizadas que se ajusten a los requisitos y necesidades específicas de una empresa o negocio.</p>
+        </section>
+        
+        <h2>Fases del Desarrollo de Software</h2>
+        
+        <div class="process-container">
+            <!-- Fase 1 -->
+            <div class="phase phase-1">
+                <div class="phase-header">
+                    <div class="phase-number">1</div>
+                    <div class="phase-title">Recopilación y Análisis de Requisitos</div>
+                </div>
+                <div class="details">
+                    <p>Fase inicial y crucial donde se identifican las necesidades del cliente y se comprende la problemática a resolver.</p>
+                    <div class="key-points">
+                        <h4>Aspectos clave:</h4>
+                        <ul>
+                            <li>Identificar el tema principal, contexto del negocio y recursos disponibles</li>
+                            <li>Establecer una definición clara del proyecto, alcance y objetivos</li>
+                            <li>Documentar en una Especificación de Requisitos del Sistema (ERS)</li>
+                            <li>Participación activa del cliente y usuarios finales</li>
+                            <li>Realizar estudio de factibilidad (económica, técnica y operativa)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fase 2 -->
+            <div class="phase phase-2">
+                <div class="phase-header">
+                    <div class="phase-number">2</div>
+                    <div class="phase-title">Diseño y Arquitectura</div>
+                </div>
+                <div class="details">
+                    <p>Los requisitos se transforman en una estructura planificada del software.</p>
+                    <div class="key-points">
+                        <h4>Aspectos clave:</h4>
+                        <ul>
+                            <li>La arquitectura conceptualiza y proyecta el sistema</li>
+                            <li>Define cómo los elementos se relacionan entre sí</li>
+                            <li>Uso de diagramas (clases, base de datos, despliegue, secuencia)</li>
+                            <li>Utilización de herramientas CASE (Enterprise Architect, Visio)</li>
+                            <li>Debe implementar todos los requisitos y servir como guía</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fase 3 -->
+            <div class="phase phase-3">
+                <div class="phase-header">
+                    <div class="phase-number">3</div>
+                    <div class="phase-title">Implementación / Programación</div>
+                </div>
+                <div class="details">
+                    <p>El diseño se traduce en código ejecutable.</p>
+                    <div class="key-points">
+                        <h4>Aspectos clave:</h4>
+                        <ul>
+                            <li>Escribir código legible, modular y fácil de mantener</li>
+                            <li>Seguir convenciones del lenguaje y patrones de diseño</li>
+                            <li>Reducir la "deuda técnica" evitando atajos</li>
+                            <li>Pruebas unitarias en equipos locales antes del despliegue</li>
+                            <li>Gestión del código mediante sistemas de control de versiones</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fase 4 -->
+            <div class="phase phase-4">
+                <div class="phase-header">
+                    <div class="phase-number">4</div>
+                    <div class="phase-title">Pruebas y Control de Calidad</div>
+                </div>
+                <div class="details">
+                    <p>Verifica que el software funciona correctamente y cumple con las especificaciones.</p>
+                    <div class="key-points">
+                        <h4>Tipos de pruebas:</h4>
+                        <ul>
+                            <li><strong>Unitarias:</strong> En módulos individuales para detectar problemas tempranamente</li>
+                            <li><strong>Integración:</strong> Garantizan que los módulos funcionen juntos</li>
+                            <li><strong>Aceptación:</strong> Formalizan el comportamiento esperado del software</li>
+                            <li><strong>Rendimiento:</strong> Evalúan la aplicación bajo condiciones específicas</li>
+                            <li>Análisis estático de código como indicador de calidad</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fase 5 -->
+            <div class="phase phase-5">
+                <div class="phase-header">
+                    <div class="phase-number">5</div>
+                    <div class="phase-title">Implementación y Despliegue</div>
+                </div>
+                <div class="details">
+                    <p>El software se instala y se pone en funcionamiento para su uso final.</p>
+                    <div class="key-points">
+                        <h4>Aspectos clave:</h4>
+                        <ul>
+                            <li>Entrega continua (Continuous Delivery) e integración continua (Continuous Integration)</li>
+                            <li>Uso de contenedores (Docker, Kubernetes) para el despliegue</li>
+                            <li>Auditoría final de SQA antes del despliegue en producción</li>
+                            <li>Despliegues frecuentes y rápidos de cambios en producción</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Fase 6 -->
+            <div class="phase phase-6">
+                <div class="phase-header">
+                    <div class="phase-number">6</div>
+                    <div class="phase-title">Mantenimiento y Soporte</div>
+                </div>
+                <div class="details">
+                    <p>Fase continua posterior al despliegue, dedicada a corregir errores e incorporar nuevos requisitos.</p>
+                    <div class="key-points">
+                        <h4>Aspectos clave:</h4>
+                        <ul>
+                            <li>Puede llevar más tiempo que el desarrollo inicial</li>
+                            <li>El software evoluciona constantemente</li>
+                            <li>Seguimiento exhaustivo durante los primeros meses en producción</li>
+                            <li>Adaptación a nuevos requerimientos o corrección de fallas</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <section class="transversal-activities">
+            <h2>Actividades Transversales y Metodologías</h2>
+            <p>Además de las fases secuenciales, el desarrollo de software implica actividades transversales y la aplicación de metodologías específicas.</p>
+            
+            <div class="activity-grid">
+                <div class="activity-card">
+                    <h4>Gestión del Proyecto</h4>
+                    <p>Planificación, estimación de recursos y costos, monitoreo del avance, y definición de puntos de control intermedios.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Gestión de Configuración</h4>
+                    <p>Control de versiones de los entregables y gestión organizada de cambios en requisitos y entorno.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Documentación</h4>
+                    <p>Especifiaciones, diagramas (UML), manuales de usuario y técnicos, y comentarios en el código.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Metodologías</h4>
+                    <p>Waterfall, Agile, Scrum, Nexus, Kanban, Programación Extrema (XP), y Proceso Unificado de Desarrollo (RUP).</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Herramientas</h4>
+                    <p>IDEs, bases de datos, control de versiones, herramientas de pruebas que apoyan cada fase del ciclo de vida.</p>
+                </div>
+                
+                <div class="activity-card">
+                    <h4>Seguridad del Software</h4>
+                    <p>Comprensión de vulnerabilidades, estrategias de ciberseguridad y medidas para proteger código y datos.</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Infografía basada en múltiples fuentes académicas y profesionales sobre desarrollo de software</p>
+            <p>© 2023 - Proceso de Desarrollo de Software</p>
+        </footer>
+    </div>
+</body>
+</html>
